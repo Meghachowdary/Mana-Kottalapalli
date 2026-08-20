@@ -168,7 +168,7 @@ function App() {
   // =========================
 
   const upiLink =
-    "upi://pay?pa=9492553629@ybl&pn=Mana%20Kottalapalli&cu=INR";
+    "upi://pay?pa=9392424944@axl&pn=Mana%20Kottalapalli&cu=INR";
 
   // =========================
   // SUBMIT DONATION
